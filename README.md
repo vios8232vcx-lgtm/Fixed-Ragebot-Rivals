@@ -1,7 +1,10 @@
 # Fixed-Ragebot-Rivals
 # Only for private testing only
 
+
+
 pcall(function()
+
     repeat task.wait() until game:IsLoaded()
     local CoreGui = game:GetService("CoreGui")
     local Players = game:GetService("Players")
