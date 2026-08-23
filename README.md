@@ -2,9 +2,9 @@
 # Only for private testing only
 
 
+Copy This -
 
-pcall(function()
-
+    pcall(function()
     repeat task.wait() until game:IsLoaded()
     local CoreGui = game:GetService("CoreGui")
     local Players = game:GetService("Players")
@@ -453,4 +453,3 @@ pcall(function()
             end
         end
     end)
-end)
